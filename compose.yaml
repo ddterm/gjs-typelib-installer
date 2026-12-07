@@ -98,26 +98,6 @@ services:
       dockerfile: centos-10.dockerfile
       target: packagekit
 
-  fedora-43:
-    <<: *x-service-base
-    environment:
-      <<: *base-environment
-      BUILD_DIR: ${PWD}/tests/build-fedora-43
-    build:
-      context: tests
-      dockerfile: fedora-43.dockerfile
-      target: base
-
-  fedora-43-packagekit:
-    <<: *x-service-packagekit
-    environment:
-      <<: *base-environment
-      BUILD_DIR: ${PWD}/tests/build-fedora-43-packagekit
-    build:
-      context: tests
-      dockerfile: fedora-43.dockerfile
-      target: packagekit
-
   fedora-44:
     <<: *x-service-base
     environment:
